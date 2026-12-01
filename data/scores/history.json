@@ -79,6 +79,14 @@
       "n_pending": 0,
       "spa": {},
       "cells": []
+    },
+    {
+      "date": "2026-12-01",
+      "generated_at": "2026-12-01T16:23:41Z",
+      "n_scored": 0,
+      "n_pending": 0,
+      "spa": {},
+      "cells": []
     }
   ]
 }
