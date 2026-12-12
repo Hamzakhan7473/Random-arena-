@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T15:32:11Z",
-  "as_of": "2026-12-11",
+  "generated_at": "2026-12-12T14:58:35Z",
+  "as_of": "2026-12-12",
   "live_since": null,
   "metric": "mase_median_vs_nochange",
   "note": "No winner is declared. beats_random_walk is true only when Hansen SPA rejects NoChange for that model at 5%.",
